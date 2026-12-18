@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+body { margin: 0; background: #0A0A0A; }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #FFDD00;
+  outline-offset: 3px;
+}
+.on-yellow a:focus-visible, .on-yellow button:focus-visible, .btn-dark:focus-visible {
+  outline-color: #fff;
+  box-shadow: 0 0 0 2px #000;
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
